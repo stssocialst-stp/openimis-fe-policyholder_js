@@ -10,7 +10,7 @@ import {
     coreConfirm,
     decodeId,
     Contributions
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import PolicyHolderInsureeFilter from "./PolicyHolderInsureeFilter";
 import { fetchPolicyHolderInsurees, deletePolicyHolderInsuree } from "../actions";
 import { bindActionCreators } from "redux";

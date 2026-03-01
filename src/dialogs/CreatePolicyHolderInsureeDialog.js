@@ -11,7 +11,7 @@ import {
     PublishedComponent,
     decodeId,
     Contributions
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { Fab, Grid } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import { createPolicyHolderInsuree } from "../actions";

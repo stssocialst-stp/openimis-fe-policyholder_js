@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { withModulesManager } from "@openimis/fe-core";
+import { withModulesManager } from "@stssocialst-stp/fe-core";
 import { injectIntl } from "react-intl";
 import ConfigBasedPicker from "./ConfigBasedPicker";
 

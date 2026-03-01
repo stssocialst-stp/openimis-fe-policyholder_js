@@ -9,7 +9,7 @@ import {
     withTooltip,
     formatMessage,
     coreConfirm
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import PolicyHolderContributionPlanBundleFilter from "./PolicyHolderContributionPlanBundleFilter";
 import PolicyHolderContributionPlanBundlePicker from "../pickers/PolicyHolderContributionPlanBundlePicker";
 import {

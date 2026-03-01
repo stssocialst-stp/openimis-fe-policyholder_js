@@ -14,7 +14,7 @@ import {
   TextAreaInput,
   FormattedMessage,
   PublishedComponent,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import {
   policyHolderCodeClear,
   policyHolderCodeSetValid,

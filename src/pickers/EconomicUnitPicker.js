@@ -3,7 +3,7 @@ import { useSelector, useDispatch } from 'react-redux';
 
 import { TextField } from '@material-ui/core';
 
-import { useModulesManager, Autocomplete } from '@openimis/fe-core';
+import { useModulesManager, Autocomplete } from '@stssocialst-stp/fe-core';
 import { fetchPolicyHolderUsers as fetchEconomicUnits } from '../actions';
 
 const EconomicUnitPicker = ({

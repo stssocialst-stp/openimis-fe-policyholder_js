@@ -1,6 +1,6 @@
 import React from "react";
 import { Paper, Grid } from "@material-ui/core";
-import { withModulesManager, FormPanel, Contributions } from "@openimis/fe-core";
+import { withModulesManager, FormPanel, Contributions } from "@stssocialst-stp/fe-core";
 import { injectIntl } from "react-intl";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import {

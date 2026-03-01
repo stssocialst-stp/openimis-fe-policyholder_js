@@ -6,7 +6,7 @@ import {
   graphqlWithVariables,
   decodeId,
   formatGQLString,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 
 const POLICYHOLDER_FULL_PROJECTION = (modulesManager) => [
   "id",

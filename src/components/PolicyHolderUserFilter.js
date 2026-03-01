@@ -4,7 +4,7 @@ import {
     formatMessage,
     PublishedComponent,
     decodeId,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { Grid, FormControlLabel, Checkbox } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import {

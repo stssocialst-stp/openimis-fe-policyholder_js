@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { PublishedComponent, decodeId } from "@openimis/fe-core";
+import { PublishedComponent, decodeId } from "@stssocialst-stp/fe-core";
 import { RIGHT_PAYMENT_SEARCH, RIGHT_PORTALPAYMENT_SEARCH } from "../constants"
 
 class PolicyHolderPaymentsTabLabel extends Component {

@@ -1,7 +1,7 @@
 import React from "react";
 import BusinessIcon from "@material-ui/icons/Business";
 import SupervisorAccountIcon from "@material-ui/icons/SupervisorAccount";
-import { FormattedMessage } from "@openimis/fe-core";
+import { FormattedMessage } from "@stssocialst-stp/fe-core";
 import messages_en from "./translations/en.json";
 import PolicyHoldersPage from "./pages/PolicyHoldersPage";
 import PolicyHolderPage from "./pages/PolicyHolderPage";

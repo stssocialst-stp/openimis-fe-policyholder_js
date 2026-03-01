@@ -1,6 +1,6 @@
 import React, { Component, Fragment } from "react";
 import { Tab, Grid, Typography } from "@material-ui/core";
-import { formatMessage, PublishedComponent, FormattedMessage, decodeId } from "@openimis/fe-core";
+import { formatMessage, PublishedComponent, FormattedMessage, decodeId } from "@stssocialst-stp/fe-core";
 import {
     RIGHT_POLICYHOLDERUSER_CREATE,
     RIGHT_POLICYHOLDERUSER_SEARCH,

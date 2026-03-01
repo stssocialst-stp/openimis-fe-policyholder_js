@@ -9,7 +9,7 @@ import {
   journalize,
   Searcher,
   PublishedComponent,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import PolicyHolderFilter from "./PolicyHolderFilter";
 import { fetchPolicyHolders, deletePolicyHolder } from "../actions";
 import { bindActionCreators } from "redux";

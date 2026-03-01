@@ -6,7 +6,7 @@ import {
   dispatchMutationReq,
   dispatchMutationResp,
   dispatchMutationErr,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { ECONOMIC_UNIT_STORAGE_KEY } from "./constants";
 
 function reducer(

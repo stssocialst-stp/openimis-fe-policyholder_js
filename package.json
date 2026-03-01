@@ -1,9 +1,15 @@
 {
-  "name": "@openimis/fe-policyholder",
+  "name": "@stssocialst-stp/fe-policyholder",
   "version": "1.0.0",
   "license": "AGPL-3.0-only",
   "description": "openIMIS Frontend PolicyHolder module",
-  "repository": "openimis/openimis-fe-policyholder_js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stssocialst-stp/openimis-fe-policyholder_js"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
   "main": "dist/index.js",
   "module": "dist/index.es.js",
   "engines": {

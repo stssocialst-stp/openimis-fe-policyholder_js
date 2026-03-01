@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { withModulesManager, formatMessageWithValues, withHistory, historyPush } from "@openimis/fe-core";
+import { withModulesManager, formatMessageWithValues, withHistory, historyPush } from "@stssocialst-stp/fe-core";
 import { injectIntl } from "react-intl";
 import { bindActionCreators } from "redux";
 import { connect } from "react-redux";

@@ -11,7 +11,7 @@ import {
     formatMessage,
     formatMessageWithValues,
     PublishedComponent
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { IconButton, Grid, Tooltip } from "@material-ui/core";
 import PolicyHolderPicker from "../pickers/PolicyHolderPicker";
 import { withTheme, withStyles } from "@material-ui/core/styles";

@@ -8,7 +8,7 @@ import {
   historyPush,
   Helmet,
   clearCurrentPaginationPage,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { injectIntl } from "react-intl";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import { connect } from "react-redux";
@@ -20,7 +20,7 @@ import {
 } from "../constants";
 import { Fab } from "@material-ui/core";
 import AddIcon from "@material-ui/icons/Add";
-import { decodeId } from "@openimis/fe-core";
+import { decodeId } from "@stssocialst-stp/fe-core";
 
 const styles = (theme) => ({
   page: theme.page,

@@ -13,7 +13,7 @@ import {
     PublishedComponent,
     decodeId,
     Contributions
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { Tooltip, Grid, IconButton } from "@material-ui/core";
 import { withTheme, withStyles } from "@material-ui/core/styles";
 import { updatePolicyHolderInsuree, replacePolicyHolderInsuree } from "../actions";

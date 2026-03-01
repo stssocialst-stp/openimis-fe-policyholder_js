@@ -11,7 +11,7 @@ import {
   formatMessage,
   PublishedComponent,
   decodeId,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { IconButton } from "@material-ui/core";
 import DeleteIcon from "@material-ui/icons/Delete";
 import { bindActionCreators } from "redux";

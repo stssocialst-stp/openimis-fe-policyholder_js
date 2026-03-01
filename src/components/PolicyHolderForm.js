@@ -15,7 +15,7 @@ import {
   journalize,
   Helmet,
   decodeId,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import { fetchPolicyHolder, clearPolicyHolder, clearPolicyHolderInsurees } from "../actions";
 import {
   RIGHT_PORTALPOLICYHOLDER_SEARCH,

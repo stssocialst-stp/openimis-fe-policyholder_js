@@ -16,7 +16,7 @@ import {
   useTranslations,
   useModulesManager,
   redirectToSamlLogout,
-} from '@openimis/fe-core';
+} from '@stssocialst-stp/fe-core';
 import { saveEconomicUnit } from '../actions';
 import { ECONOMIC_UNIT_STORAGE_KEY, MODULE_NAME, REF_PUBLIC_GDPR_PAGE } from '../constants';
 import EconomicUnitPicker from '../pickers/EconomicUnitPicker';
