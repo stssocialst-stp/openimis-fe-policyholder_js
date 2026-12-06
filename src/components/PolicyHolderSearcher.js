@@ -274,7 +274,7 @@ class PolicyHolderSearcher extends Component {
     return (
       <Fragment>
         <Searcher
-            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, nome, NIF..." }}
+            quickSearch={{ filterKey: "code_Icontains", placeholder: "Pesquisar por código, nome, NIF..." }}
             persistFilters
             searcherKey="policyholder_holders"
           module='policyHolder'

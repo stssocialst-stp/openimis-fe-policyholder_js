@@ -223,7 +223,6 @@ class PolicyHolderContributionPlanBundleSearcher extends Component {
         return (
             <Fragment>
                 <Searcher
-            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por código, nome..." }}
             persistFilters
             searcherKey="policyholder_cp_bundle"
                     module="policyHolder"

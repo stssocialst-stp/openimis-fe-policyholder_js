@@ -310,7 +310,6 @@ class PolicyHolderUserSearcher extends Component {
     } = this.props;
     return (
       <Searcher
-            quickSearch={{ filterKey: "search", placeholder: "Pesquisar por username..." }}
             persistFilters
             searcherKey="policyholder_users"
         module='policyHolder'
